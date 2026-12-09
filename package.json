@@ -98,7 +98,7 @@
   },
   "homepage": "https://github.com/kitze/gtb",
   "devDependencies": {
-    "babel-cli": "6.1.18",
+    "babel-cli": "6.26.0",
     "babel-preset-es2015": "6.1.18"
   }
 }
