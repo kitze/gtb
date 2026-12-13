@@ -62,7 +62,7 @@
     "protractor": "2.3.0",
     "q": "1.4.1",
     "run-sequence": "1.1.2",
-    "shelljs": "0.5.3",
+    "shelljs": "0.10.0",
     "yargs": "3.27.0"
   },
   "engines": {
